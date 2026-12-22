@@ -2,6 +2,9 @@
 
 **Installing with an AI assistant? Give it [INSTALL_FOR_AI.md](INSTALL_FOR_AI.md).**
 
+> **Beta.** All 236 tools were tested live on progeCAD 2026 Professional ITA before the code was packaged for release.
+> The live retest of this packaged version is still pending. Work on copies of your drawings, and please report problems.
+
 Lets an AI assistant draw, edit, check and export drawings in progeCAD Professional on your own Windows PC,
 through the Model Context Protocol (MCP) and progeCAD's COM automation.
 
