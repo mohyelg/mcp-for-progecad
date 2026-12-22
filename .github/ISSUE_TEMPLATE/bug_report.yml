@@ -1,0 +1,42 @@
+name: Bug report
+description: Something does not work
+body:
+  - type: markdown
+    attributes:
+      value: Remove client names, drawing names and personal paths before you post.
+  - type: input
+    id: progecad
+    attributes:
+      label: progeCAD version, edition and language
+      placeholder: progeCAD 2026 Professional ITA
+    validations:
+      required: true
+  - type: textarea
+    id: doctor
+    attributes:
+      label: Doctor output
+      description: "Output of `progecad-mcp --doctor`"
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: client
+    attributes:
+      label: MCP client
+      placeholder: Claude Desktop, Claude Code, Codex, Cursor, VS Code
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: Include the tool name and the error `kind`, if there is one.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before posting
+      options:
+        - label: I use a licensed progeCAD Professional.
+          required: true
+        - label: This report contains no client data, licence numbers or personal paths.
+          required: true

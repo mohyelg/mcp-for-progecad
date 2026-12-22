@@ -1,0 +1,33 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# local run data: never publish
+work/
+validation/
+validation-MOCK/
+jobs/
+*.log
+adapter_profile.json
+
+# drawings and output
+*.dwg
+*.dxf
+*.dwt
+*.bak
+*.sv$
+*.pdf
+*.png
+
+# vendor files must never be committed
+*.dll
+*.tlb
+*.chm
+*.ctb
+*.stb
+*.pc3
+gen_py/
